@@ -27,6 +27,7 @@ redirect_from:
   <div class="updates-heading"><h2 class="section-title" id="news-title">News</h2></div>
   <div>
     <ul class="news-list">
+      <li class="news-item"><time datetime="2026-12">2026.12</time><p>Our paper on <a href="/publications/#paper-scarce-expert-attention">allocating scarce expert attention</a> has been accepted to <strong>AAAI 2027</strong> (Main Technical Track).</p></li>
       <li class="news-item"><time datetime="2026-09">2026.09</time><p>One paper accepted in <strong>Genome Biology</strong>. </p></li>
       <li class="news-item"><time datetime="2026-06">2026.06</time><p>One paper accepted to an <strong>ICML 2026 Workshop</strong>, with an <strong>oral presentation</strong> at the FAGEN Workshop.</p></li>
       <li class="news-item"><time datetime="2026-05">2026.05</time><p>One paper accepted to <strong>ICML 2026</strong>.</p></li>

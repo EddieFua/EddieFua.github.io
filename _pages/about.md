@@ -9,66 +9,105 @@ redirect_from:
   - /about.html
 ---
 <span class="anchor-alias" id="about-me"></span>
-<section class="hero container" id="about" aria-labelledby="hero-title">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <p class="hero-kicker">Biostatistics <span aria-hidden="true">·</span> Genomics <span aria-hidden="true">·</span> AI</p>
-      <h1 id="hero-title">Yinghao Fu</h1>
-      <p class="hero-subtitle">Ph.D. student in Biostatistics</p>
-      <p class="hero-affiliation">City University of Hong Kong</p>
-      <p class="bio">I am a third-year Ph.D. student at CityU, advised by <a href="https://yiyangphd.github.io/" target="_blank" rel="noopener noreferrer">Prof. Yi Yang</a>. I develop data-driven and theory-driven methods for genomic data analysis, with applications in healthcare.</p>
-      <div class="profile-links" aria-label="Academic profiles and contact"><a href="mailto:yinghao.fu@my.cityu.edu.hk">Email</a><a href="https://scholar.google.com/citations?user=8vBEgIYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://github.com/EddieFua" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://orcid.org/0009-0006-0265-1239" target="_blank" rel="noopener noreferrer">ORCID</a></div>
-    </div>
-    <figure class="profile-photo"><img src="{{ '/images/profile.png' | relative_url }}" width="703" height="746" alt="Yinghao Fu standing beside a lake" fetchpriority="high"><figcaption>Hong Kong SAR, China</figcaption></figure>
+<span class="anchor-alias" id="research"></span>
+<span class="anchor-alias" id="research-map"></span>
+<section class="profile" id="about" aria-labelledby="hero-title">
+  <img class="profile-photo" src="{{ '/images/profile.jpg' | relative_url }}" width="703" height="746"
+       alt="Yinghao Fu by a lake" fetchpriority="high">
+  <h1 id="hero-title">Yinghao Fu</h1>
+  <p class="affiliation">I am a third-year Ph.D. student in Biostatistics at City University of Hong Kong, advised by <a href="https://yiyangphd.github.io/" target="_blank" rel="noopener noreferrer">Prof. Yi Yang</a>.</p>
+  <p class="bio">My research spans <strong>statistical genomics</strong> and <strong>human–AI collaboration</strong>. I study how genetic variation shapes disease risk and how AI can help clinicians make decisions under uncertainty.</p>
+  <div class="profile-links" aria-label="Academic profiles">
+    <a href="https://scholar.google.com/citations?user=8vBEgIYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://github.com/EddieFua" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://orcid.org/0009-0006-0265-1239" target="_blank" rel="noopener noreferrer">ORCID</a>
   </div>
 </section>
+
 <span class="anchor-alias" id="-news"></span>
-<section class="updates container" id="news" aria-labelledby="news-title">
-  <div class="updates-heading"><h2 class="section-title" id="news-title">News</h2></div>
+<section class="updates" id="news" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
   <div>
     <ul class="news-list">
-      <li class="news-item"><time datetime="2026-12">2026.12</time><p>One paper accepted to <strong>AAAI 2027</strong>.</p></li>
-      <li class="news-item"><time datetime="2026-09">2026.09</time><p>One paper accepted in <strong>Genome Biology</strong>. </p></li>
-      <li class="news-item"><time datetime="2026-06">2026.06</time><p>One paper accepted to an <strong>ICML 2026 Workshop</strong>, with an <strong>oral presentation</strong> at the FAGEN Workshop.</p></li>
-      <li class="news-item"><time datetime="2026-05">2026.05</time><p>One paper accepted to <strong>ICML 2026</strong>.</p></li>
-      <li class="news-item"><time datetime="2025-09">2025.09</time><p><strong>Best Paper Award</strong> at the NeurIPS 2025 Workshop on GenAI for Health: Potential, Trust, and Policy Compliance. </p></li>
+      <li class="news-item"><time datetime="2026-12">Dec 2026</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-scarce-expert-attention">AAAI 2027</a></strong>.</p></li>
+      <li class="news-item"><time datetime="2026-09">Sep 2026</time><p>One paper accepted by <strong><a href="{{ '/publications/' | relative_url }}#paper-knot">Genome Biology</a></strong>.</p></li>
+      <li class="news-item"><time datetime="2026-06">Jun 2026</time><p>One paper accepted for oral presentation at the <strong>ICML 2026 FAGEN Workshop</strong>.</p></li>
+      <li class="news-item"><time datetime="2026-05">May 2026</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-beyond-accuracy">ICML 2026</a></strong>.</p></li>
+      <li class="news-item"><time datetime="2025-09">Sep 2025</time><p><strong><a href="{{ '/publications/' | relative_url }}#paper-unanchoring">Best Paper Award</a></strong> at the NeurIPS 2025 Workshop on GenAI for Health.</p></li>
     </ul>
-    <details class="news-archive"><summary>Earlier updates <span class="archive-years">2024–2025</span></summary><ul class="news-list">
-      <li class="news-item"><time datetime="2025-06">2025.06</time><p>Three papers accepted to <strong>ICML 2025 Workshops</strong>: an <a href="https://openreview.net/forum?id=PcLnHRmZ86" target="_blank" rel="noopener noreferrer">oral at CFAgentic</a>, a <a href="https://openreview.net/forum?id=bYUqizOfpx" target="_blank" rel="noopener noreferrer">poster at MoFA</a>, and a paper at <a href="https://pral-workshop.github.io/" target="_blank" rel="noopener noreferrer">PRAL</a>.</p></li>
-      <li class="news-item"><time datetime="2025-03">2025.03</time><p>One paper accepted in <strong>Frontiers in Genetics</strong>.</p></li>
-      <li class="news-item"><time datetime="2024-07">2024.07</time><p>Invited talk at the <strong>EcoStat Conference</strong> in Beijing.</p></li>
-      <li class="news-item"><time datetime="2024-05">2024.05</time><p>One paper accepted to <strong>ICML 2024</strong>.</p></li>
-      <li class="news-item"><time datetime="2024-04">2024.04</time><p>One paper accepted in <strong>Genome Research</strong>.</p></li>
-      <li class="news-item"><time datetime="2024-01">2024.01</time><p>Gave a talk at <strong>PMOSHK</strong> in Hong Kong.</p></li>
-      <li class="news-item"><time datetime="2024-01">2024.01</time><p>One paper accepted to <strong>ICLR 2024</strong>.</p></li>
-    </ul></details>
+    <details class="news-archive">
+      <summary>Earlier news</summary>
+      <ul class="news-list">
+        <li class="news-item"><time datetime="2025-06">Jun 2025</time><p>Three papers accepted to <strong>ICML 2025 Workshops</strong>: an <a href="https://openreview.net/forum?id=PcLnHRmZ86" target="_blank" rel="noopener noreferrer">oral presentation at CFAgentic</a>, a <a href="https://openreview.net/forum?id=bYUqizOfpx" target="_blank" rel="noopener noreferrer">poster at MoFA</a>, and a paper at <a href="https://pral-workshop.github.io/" target="_blank" rel="noopener noreferrer">PRAL</a>.</p></li>
+        <li class="news-item"><time datetime="2025-03">Mar 2025</time><p>One paper accepted by <strong><a href="{{ '/publications/' | relative_url }}#paper-stsisal">Frontiers in Genetics</a></strong>.</p></li>
+        <li class="news-item"><time datetime="2024-07">Jul 2024</time><p>Invited talk at the <strong>EcoStat Conference</strong> in Beijing.</p></li>
+        <li class="news-item"><time datetime="2024-05">May 2024</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-neuro-symbolic-tpp">ICML 2024</a></strong>.</p></li>
+        <li class="news-item"><time datetime="2024-04">Apr 2024</time><p>One paper accepted by <strong><a href="{{ '/publications/' | relative_url }}#paper-network-mediation">Genome Research</a></strong>.</p></li>
+        <li class="news-item"><time datetime="2024-01">Jan 2024</time><p>Gave a talk at <strong>PMOSHK</strong> in Hong Kong.</p></li>
+        <li class="news-item"><time datetime="2024-01">Jan 2024</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-logic-guided-collaboration">ICLR 2024</a></strong>.</p></li>
+      </ul>
+    </details>
   </div>
 </section>
-<span class="anchor-alias" id="research"></span>
-<section class="research container section research-map" id="research-map" data-research-map aria-labelledby="research-title">
-  <div class="research-map-heading"><h2 class="section-title" id="research-title">Research map</h2></div>
-  <p class="research-root">Statistical learning for genomics and healthcare</p>
-  <div class="research-pillars">
-    <section class="research-pillar" aria-labelledby="genomics-pillar"><h3 class="research-pillar-title" id="genomics-pillar">Statistical genomics</h3>
-<article class="research-topic" aria-labelledby="question-genetic-risk">
-  <div class="research-topic-heading"><span class="research-topic-index" aria-hidden="true">01</span><h4 class="research-question" id="question-genetic-risk">Genetic risk modeling</h4></div>
-  <p class="research-description">Linking genetic variation and interactions to disease risk.</p>
-</article>
-<article class="research-topic" aria-labelledby="question-biological-structure">
-  <div class="research-topic-heading"><span class="research-topic-index" aria-hidden="true">02</span><h4 class="research-question" id="question-biological-structure">Cellular composition and molecular networks</h4></div>
-  <p class="research-description">Deconvolving spatial data and exploring molecular relationships.</p>
-</article>
-    </section>
-    <section class="research-pillar" aria-labelledby="reasoning-pillar"><h3 class="research-pillar-title" id="reasoning-pillar">Interpretable learning and clinical reasoning</h3>
-<article class="research-topic" aria-labelledby="question-structured-reasoning">
-  <div class="research-topic-heading"><span class="research-topic-index" aria-hidden="true">03</span><h4 class="research-question" id="question-structured-reasoning">Logic-guided learning</h4></div>
-  <p class="research-description">Combining logical rules with data-driven models.</p>
-</article>
-<article class="research-topic" aria-labelledby="question-collaborative-diagnosis">
-  <div class="research-topic-heading"><span class="research-topic-index" aria-hidden="true">04</span><h4 class="research-question" id="question-collaborative-diagnosis">Collaborative diagnosis</h4></div>
-  <p class="research-description">Coordinating expertise for complex and rare disease diagnosis.</p>
-</article>
-    </section>
+
+<section class="featured" id="featured-publications" aria-labelledby="featured-title">
+  <div class="featured-heading">
+    <h2 id="featured-title">Featured publications</h2>
+    <a class="all-publications" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
   </div>
-  <div class="research-map-footer"><a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a></div>
+  <article class="featured-paper" aria-labelledby="featured-knot">
+    <a class="paper-figure" href="{{ '/images/featured/knot.jpg' | relative_url }}" data-caption="Genome Biology · 2026" aria-label="Enlarge figure for Genome Biology · 2026">
+      <img src="{{ '/images/featured/knot.jpg' | relative_url }}" width="2200" height="1655" alt="KNOT compares genetic variants with knockoffs to identify risk variants and interactions in families." loading="lazy" decoding="async">
+    </a>
+    <div class="featured-text">
+      <h3 class="pub-title" id="featured-knot"><a href="https://link.springer.com/article/10.1186/s13059-026-04285-7" target="_blank" rel="noopener noreferrer">KNOT: a knockoff-augmented neural network for identifying risk variants and epistatic interactions in family-based association studies.</a></h3>
+      <p class="pub-authors"><strong>Fu, Y.</strong>, &amp; Yang, Y.</p>
+      <p class="pub-venue">Genome Biology · 2026</p>
+    </div>
+  </article>
+
+  <article class="featured-paper" aria-labelledby="featured-logic-guided-collaboration">
+    <a class="paper-figure" href="{{ '/images/paper2.png' | relative_url }}" data-caption="ICLR 2024" aria-label="Enlarge figure for ICLR 2024">
+      <img src="{{ '/images/paper2.png' | relative_url }}" width="1790" height="952" alt="A rule encoder connects scene graphs, logical rules, and human feedback." loading="lazy" decoding="async">
+    </a>
+    <div class="featured-text">
+      <h3 class="pub-title" id="featured-logic-guided-collaboration"><a href="https://openreview.net/forum?id=TWC4gLoAxY" target="_blank" rel="noopener noreferrer">Enhancing Human-AI Collaboration Through Logic-Guided Reasoning</a></h3>
+      <p class="pub-authors">Cao, C.<sup>*</sup>, <strong>Fu, Y.</strong><sup>*</sup>, Xv, S., Zhang, R., &amp; Li, S.</p>
+      <p class="pub-venue">ICLR 2024</p>
+    </div>
+  </article>
+
+  <article class="featured-paper" aria-labelledby="featured-network-mediation">
+    <a class="paper-figure" href="{{ '/images/paper1.png' | relative_url }}" data-caption="Genome Research · 2024" aria-label="Enlarge figure for Genome Research · 2024">
+      <img src="{{ '/images/paper1.png' | relative_url }}" width="1280" height="822" alt="A network of molecular mediators links exposures to a clinical outcome." loading="lazy" decoding="async">
+    </a>
+    <div class="featured-text">
+      <h3 class="pub-title" id="featured-network-mediation"><a href="https://genome.cshlp.org/content/34/4/642" target="_blank" rel="noopener noreferrer">A new framework for exploratory network mediator analysis in omics data</a></h3>
+      <p class="pub-authors">Cai, Q.<sup>*</sup>, <strong>Fu, Y.</strong><sup>*</sup>, Lyu, C.<sup>*</sup>, Wang, Z., Rao, S., Alvarez, J. A., Bai, Y., Kang, J., &amp; Yu, T.</p>
+      <p class="pub-venue">Genome Research · 2024</p>
+    </div>
+  </article>
+
+  <article class="featured-paper" aria-labelledby="featured-scarce-expert-attention">
+    <a class="paper-figure" href="{{ '/images/featured/aaai-consultation.svg' | relative_url }}" data-caption="AAAI 2027 · Method schematic based on the abstract" aria-label="Enlarge figure for AAAI 2027">
+      <img src="{{ '/images/featured/aaai-consultation.svg' | relative_url }}" width="840" height="442" alt="Schematic based on the abstract. Starting with an AI prior, consult the most informative expert and update the posterior until the confidence target is met." loading="lazy" decoding="async">
+    </a>
+    <div class="featured-text">
+      <h3 class="pub-title" id="featured-scarce-expert-attention"><a href="https://openreview.net/forum?id=wVtyVnelgS" target="_blank" rel="noopener noreferrer">Allocating Scarce Expert Attention: Sequential Information Acquisition with an AI Prior</a></h3>
+      <p class="pub-authors"><strong>Fu, Y.</strong><sup>*</sup>, Yang, C.<sup>*</sup>, Chen, X., Yan, Y., &amp; Li, S.</p>
+      <p class="pub-venue">AAAI 2027 &nbsp;<a href="https://openreview.net/pdf?id=wVtyVnelgS" target="_blank" rel="noopener noreferrer" aria-label="AAAI 2027 paper PDF">[PDF]</a></p>
+    </div>
+  </article>
+  <p class="contribution-note">* Equal contribution</p>
 </section>
+
+<dialog class="figure-viewer" aria-labelledby="figure-title">
+  <div class="figure-bar">
+    <h2 id="figure-title">Figure</h2>
+    <button type="button" class="zoom-figure" aria-controls="figure-canvas">Zoom in</button>
+    <form method="dialog"><button type="submit" autofocus>Close <span aria-hidden="true">×</span></button></form>
+  </div>
+  <div class="figure-canvas" id="figure-canvas" tabindex="0"><img alt=""></div>
+</dialog>

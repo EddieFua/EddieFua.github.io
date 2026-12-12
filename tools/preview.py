@@ -4,6 +4,7 @@
 import argparse
 import html
 import re
+from textwrap import indent
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from io import BytesIO
@@ -54,8 +55,10 @@ def render_page(route="/"):
         raise FileNotFoundError(f"No page for {route}")
     metadata, content = page
     _, layout = split_frontmatter((ROOT / "_layouts/home.html").read_text("utf-8"))
-    rendered = layout.replace("{{ content }}", content)
-    for key in ("title", "section"):
+    rendered = layout.replace("    {{ content }}", indent(content.strip(), "    "))
+    active = 'data-nav="' + metadata.get("section", "") + '"'
+    rendered = rendered.replace(active, active + ' aria-current="page"')
+    for key in ("title", "section", "permalink"):
         rendered = re.sub(r"\{\{\s*page\." + key + r"\s*\}\}",
                           lambda match: html.escape(metadata.get(key, ""), quote=True), rendered)
     rendered = re.sub(r"\{\{\s*(['\"])(.*?)\1\s*\|\s*relative_url\s*\}\}",
@@ -114,7 +117,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--host", default="127.0.0.1", help="Bind address (default: 127.0.0.1)")
     parser.add_argument("--port", type=int, default=4173, help="Port (default: 4173)")
+    parser.add_argument("--build", action="store_true",
+                        help="Refresh the four GitHub Pages HTML files from _pages and exit")
     args = parser.parse_args()
+    if args.build:
+        routes = ("/", "/publications/", "/experience/", "/contact/")
+        rendered = {route: render_page(route) for route in routes}
+        for route, content in rendered.items():
+            target = ROOT / route.strip("/") / "index.html"
+            target.parent.mkdir(exist_ok=True)
+            target.write_bytes(content)
+            print(f"Updated {target.relative_to(ROOT)}")
+        return
     try:
         server = ThreadingHTTPServer((args.host, args.port), PreviewHandler)
     except OSError as error:

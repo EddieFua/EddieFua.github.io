@@ -11,8 +11,10 @@
       "#-invited-talks": ["experience", "#-invited-talks"],
       "#-services": ["experience", "#-services"],
       "#-teaching": ["experience", "#-teaching"],
-      "#contact": ["contact", ""],
     };
+    if (document.body.dataset.page === "home" && window.location.hash === "#contact") {
+      document.querySelector(".header-email")?.focus();
+    }
     if (document.body.dataset.page === "home" && legacySections[window.location.hash]) {
       const [page, anchor] = legacySections[window.location.hash];
       const link = document.querySelector(`[data-nav="${page}"]`);
@@ -22,43 +24,35 @@
       }
     }
 
-    const header = document.querySelector("[data-header]");
-    const menuToggle = document.querySelector("[data-menu-toggle]");
-    const navigation = document.getElementById("site-navigation");
-
-    function closeMenu(returnFocus = false) {
-      const wasOpen = document.body.classList.contains("menu-open");
-      document.body.classList.remove("menu-open");
-      menuToggle?.setAttribute("aria-expanded", "false");
-      menuToggle?.setAttribute("aria-label", "Open navigation");
-      if (returnFocus && wasOpen) menuToggle?.focus();
-    }
-
-    menuToggle?.addEventListener("click", () => {
-      const isOpen = document.body.classList.toggle("menu-open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-    });
-
-    navigation?.addEventListener("click", (event) => {
-      if (event.target.closest("a")) closeMenu();
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMenu(true);
-    });
-
-    const desktop = window.matchMedia("(min-width: 621px)");
-    desktop.addEventListener("change", (event) => {
-      if (event.matches) closeMenu();
-    });
-
-    if (header) {
-      const updateHeader = () => {
-        header.classList.toggle("is-scrolled", window.scrollY > 16);
-      };
-      updateHeader();
-      window.addEventListener("scroll", updateHeader, { passive: true });
+    const viewer = document.querySelector(".figure-viewer");
+    if (viewer?.showModal) {
+      const enlarged = viewer.querySelector("img");
+      const title = viewer.querySelector("#figure-title");
+      const canvas = viewer.querySelector(".figure-canvas");
+      const zoom = viewer.querySelector(".zoom-figure");
+      function setZoom(zoomed) {
+        canvas.classList.toggle("zoomed", zoomed);
+        zoom.textContent = zoomed ? "Fit to window" : "Zoom in";
+        canvas.scrollTo(0, 0);
+      }
+      zoom.addEventListener("click", () => setZoom(!canvas.classList.contains("zoomed")));
+      document.querySelectorAll(".paper-figure").forEach((link) => {
+        link.setAttribute("aria-haspopup", "dialog");
+        link.addEventListener("click", (event) => {
+          if (event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+          event.preventDefault();
+          const preview = link.querySelector("img");
+          title.textContent = link.dataset.caption;
+          enlarged.alt = preview.alt;
+          enlarged.src = link.href;
+          viewer.showModal();
+          setZoom(false);
+        });
+      });
+      viewer.addEventListener("click", (event) => {
+        if (event.target === viewer) viewer.close();
+      });
+      viewer.addEventListener("close", () => enlarged.removeAttribute("src"));
     }
 
     const publications = [...document.querySelectorAll("[data-publication]")];
@@ -95,11 +89,13 @@
           .some((publication) => !publication.hidden);
       });
 
-      if (resultCount) resultCount.textContent = `${visibleCount} ${visibleCount === 1 ? "work" : "works"}`;
+      if (resultCount) resultCount.textContent = !query ? "" : `${visibleCount} ${visibleCount === 1 ? "work" : "works"}`;
       if (empty) empty.hidden = visibleCount !== 0;
       if (reset) reset.hidden = !query;
     }
 
+    const tools = document.querySelector(".publication-tools");
+    if (tools) tools.hidden = false;
     search?.addEventListener("input", updatePublications);
     reset?.addEventListener("click", () => {
       if (search) search.value = "";
@@ -112,7 +108,6 @@
     const currentPage = document.body.dataset.page;
     document.querySelectorAll(".nav-link[data-nav]").forEach((link) => {
       const isActive = Boolean(currentPage) && link.dataset.nav === currentPage;
-      link.classList.toggle("is-active", isActive);
       if (isActive) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     });

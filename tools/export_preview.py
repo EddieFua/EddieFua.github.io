@@ -31,14 +31,21 @@ def export_preview(destination):
     pages = discover_pages()
     css = (ROOT / "assets/css/home.css").read_text("utf-8").replace("</style", "<\\/style")
     javascript = (ROOT / "assets/js/home.js").read_text("utf-8").replace("</script", "<\\/script")
-    portrait = image_data_url(ROOT / "images/profile.png")
+
     for route in pages:
         html = render_page(route).decode("utf-8")
         html = html.replace('<link rel="stylesheet" href="/assets/css/home.css">',
                             f"<style>\n{css}\n</style>")
         html = html.replace('<script src="/assets/js/home.js" defer></script>',
                             f"<script>\n{javascript}\n</script>")
-        html = html.replace('src="/images/profile.png"', f'src="{portrait}"')
+        for src in set(re.findall(r'<img\s[^>]*?src="(/images/[^"]+)"', html)):
+            path = (ROOT / src.lstrip("/")).resolve()
+            if not path.is_relative_to(ROOT / "images"):
+                raise ValueError(f"Invalid image path: {src}")
+            url = image_data_url(path)
+            # The same image may also be linked for full-size viewing.
+            html = html.replace(f'src="{src}"', f'src="{url}"')
+            html = html.replace(f'href="{src}"', f'href="{url}"')
         current = output_name(route)
 
         def local_link(match):

@@ -1,30 +1,40 @@
-# Local website preview
+# Editing the homepage
 
-From the repository folder, run:
+Edit the HTML in `_pages/about.md`, `_pages/publications.html`, or
+`_pages/experience.html`. The old `/contact/` address still works for existing
+links. The shared layout is in `_layouts/home.html`. Styles and behavior live
+in `assets/css/home.css` and `assets/js/home.js`.
+
+From the repository root, preview your changes with Python 3.9 or newer.
 
 ```sh
 python3 tools/preview.py
 ```
 
-Open **http://127.0.0.1:4173/**. The homepage, publications, experience, and contact pages are separate pages with working navigation. The server rereads source files on each request; refresh your browser after edits. Stop the preview with `Ctrl+C`.
+Open http://127.0.0.1:4173/ and refresh after editing. Stop with Ctrl+C.
+Pass `--port 4174` to use another port.
 
-Use `--port 4174` to choose another port, or `--host` to change the bind address. The default address keeps the preview on your computer.
+## Prepare the GitHub Pages files
 
-To create a portable preview that you can keep and open without a running server:
+```sh
+python3 tools/preview.py --build
+git diff --stat
+```
+
+This command rewrites the four static `index.html` files from the sources
+above. Include both the source and generated files in your commit. The
+GitHub Pages workflow copies the static files directly. Changes made only
+to a generated file will be lost the next time you run `--build`.
+
+## Export a standalone preview
 
 ```sh
 python3 tools/export_preview.py /absolute/path/to/preview-folder
 ```
 
-Open the exported `index.html` in a browser. Navigation uses relative file links, and each page embeds its styles, scripts, and profile photograph. External publication and academic profile links retain their original destinations.
+Open the exported `index.html` in a browser. Local navigation uses relative
+links. Styles, scripts and the portrait are embedded for offline viewing.
+External links still require an internet connection.
 
-These dependency-free previews support the site's HTML pages, basic page metadata, and `relative_url` references. They are conveniences for visual review, not full Jekyll builds: they do not run Jekyll plugins or convert Markdown.
-
-For the production build, use the repository's Jekyll environment:
-
-```sh
-bundle install
-bundle exec jekyll build
-```
-
-Neither preview tool publishes or pushes to GitHub. The local server exposes only rendered pages and supported files in `assets/`, `images/`, and `files/`; repository internals and directory listings are unavailable.
+These tools use only Python's standard library. They support this site's
+HTML and template fields. They do not run Jekyll, commit, or publish.

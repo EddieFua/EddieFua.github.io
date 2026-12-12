@@ -35,12 +35,12 @@ redirect_from:
       <li class="news-item"><time datetime="2026-09">Sep 2026</time><p>One paper accepted by <strong><a href="{{ '/publications/' | relative_url }}#paper-knot">Genome Biology</a></strong>.</p></li>
       <li class="news-item"><time datetime="2026-06">Jun 2026</time><p>One paper accepted for oral presentation at the <strong>ICML 2026 FAGEN Workshop</strong>.</p></li>
       <li class="news-item"><time datetime="2026-05">May 2026</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-beyond-accuracy">ICML 2026</a></strong>.</p></li>
-      <li class="news-item"><time datetime="2025-09">Sep 2025</time><p><strong><a href="{{ '/publications/' | relative_url }}#paper-unanchoring">Best Paper Award</a></strong> at the NeurIPS 2025 Workshop on GenAI for Health.</p></li>
+      <li class="news-item"><time datetime="2025-09">Sep 2025</time><p><strong><a href="{{ '/publications/' | relative_url }}#paper-unanchoring">Best Paper Award</a></strong> at the <strong>NeurIPS 2025 Workshop on GenAI for Health</strong>.</p></li>
     </ul>
     <details class="news-archive">
       <summary>Earlier news</summary>
       <ul class="news-list">
-        <li class="news-item"><time datetime="2025-06">Jun 2025</time><p>Three papers accepted to <strong>ICML 2025 Workshops</strong>: an <a href="https://openreview.net/forum?id=PcLnHRmZ86" target="_blank" rel="noopener noreferrer">oral presentation at CFAgentic</a>, a <a href="https://openreview.net/forum?id=bYUqizOfpx" target="_blank" rel="noopener noreferrer">poster at MoFA</a>, and a paper at <a href="https://pral-workshop.github.io/" target="_blank" rel="noopener noreferrer">PRAL</a>.</p></li>
+        <li class="news-item"><time datetime="2025-06">Jun 2025</time><p>Three papers accepted to <strong>ICML 2025 Workshops</strong>: an oral presentation at <a href="https://openreview.net/forum?id=PcLnHRmZ86" target="_blank" rel="noopener noreferrer">CFAgentic</a>, a poster at <a href="https://openreview.net/forum?id=bYUqizOfpx" target="_blank" rel="noopener noreferrer">MoFA</a>, and a paper at <a href="https://pral-workshop.github.io/" target="_blank" rel="noopener noreferrer">PRAL</a>.</p></li>
         <li class="news-item"><time datetime="2025-03">Mar 2025</time><p>One paper accepted by <strong><a href="{{ '/publications/' | relative_url }}#paper-stsisal">Frontiers in Genetics</a></strong>.</p></li>
         <li class="news-item"><time datetime="2024-07">Jul 2024</time><p>Invited talk at the <strong>EcoStat Conference</strong> in Beijing.</p></li>
         <li class="news-item"><time datetime="2024-05">May 2024</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-neuro-symbolic-tpp">ICML 2024</a></strong>.</p></li>
@@ -91,8 +91,8 @@ redirect_from:
   </article>
 
   <article class="featured-paper" aria-labelledby="featured-scarce-expert-attention">
-    <a class="paper-figure" href="{{ '/images/featured/aaai-consultation.svg' | relative_url }}" data-caption="AAAI 2027 · Method schematic based on the abstract" aria-label="Enlarge figure for AAAI 2027">
-      <img src="{{ '/images/featured/aaai-consultation.svg' | relative_url }}" width="840" height="442" alt="Schematic based on the abstract. Starting with an AI prior, consult the most informative expert and update the posterior until the confidence target is met." loading="lazy" decoding="async">
+    <a class="paper-figure" href="{{ '/images/featured/aaai-framework.png' | relative_url }}" data-caption="AAAI 2027 · Sequential expert consultation" aria-label="Enlarge figure for AAAI 2027">
+      <img src="{{ '/images/featured/aaai-framework.png' | relative_url }}" width="2880" height="1496" alt="An AI model makes an initial assessment, selects specialists to consult in sequence, and updates its recommendation for the clinician’s final decision and follow-up." loading="lazy" decoding="async">
     </a>
     <div class="featured-text">
       <h3 class="pub-title" id="featured-scarce-expert-attention"><a href="https://openreview.net/forum?id=wVtyVnelgS" target="_blank" rel="noopener noreferrer">Allocating Scarce Expert Attention: Sequential Information Acquisition with an AI Prior</a></h3>

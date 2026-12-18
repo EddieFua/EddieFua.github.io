@@ -99,7 +99,7 @@ button, summary { cursor: pointer; }
 .news-list { padding: 0; list-style: none; }
 .news-item { display: grid; grid-template-columns: 5.5rem 1fr; align-items: baseline; gap: 1.25rem; }
 .news-item + .news-item { margin-top: .46rem; }
-.news-item time, .date, .pub-year { color: var(--muted); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.news-item time, .date { color: var(--muted); font-size: 1rem; font-variant-numeric: tabular-nums; }
 .news-item strong, .news-item a { color: var(--link); font-weight: 600; }
 .news-item a { display: inline-block; max-width: 100%; }
 .news-archive { margin-top: .65rem; }
@@ -175,7 +175,7 @@ body:has(.figure-viewer[open]) { overflow: hidden; }
 #publication-count { position: absolute; right: 0; top: 100%; padding-top: .2rem; color: var(--muted); font-size: .875rem; }
 #publication-empty { margin-top: 2.5rem; }
 .publication-group { margin-top: 2.25rem; }
-.publication { display: grid; grid-template-columns: 4.5rem minmax(0,1fr); gap: 1rem; align-items: baseline; }
+.publication-group h2 { font-variant-numeric: lining-nums tabular-nums; }
 /* Leave the heading visible when a News link targets the first paper. */
 .publication-group h2 + .publication { scroll-margin-top: 3.25rem; }
 .publication + .publication { margin-top: 1.45rem; }
@@ -185,7 +185,6 @@ body:has(.figure-viewer[open]) { overflow: hidden; }
 .pub-authors sup { line-height: 0; font-size: .86em; }
 .pub-venue { color: var(--ink); font-weight: 600; }
 .pub-venue-label { display: block; }
-.in-preparation { font-weight: 400; font-style: italic; }
 .pub-award { color: var(--muted); font-size: .96875rem; font-style: italic; margin-right: .875rem; }
 .pub-award-best { color: #88520b; font-weight: 600; font-style: normal; }
 
@@ -239,8 +238,6 @@ body:has(.figure-viewer[open]) { overflow: hidden; }
   .updates, .featured, .publication-group, .experience section { margin-top: 1.75rem; }
   .publication-head { align-items: start; flex-direction: column; }
   .publication-tools { width: 100%; }
-  .publication { display: block; }
-  .pub-year { margin-bottom: .125rem; }
   .pub-title { font-size: 1.125rem; }
   .publication + .publication { margin-top: 1.25rem; }
   .dated, .experience dl { grid-template-columns: minmax(0,1fr); gap: .2rem; }

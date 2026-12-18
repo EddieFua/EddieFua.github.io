@@ -31,6 +31,7 @@ redirect_from:
   <h2 id="news-title">News</h2>
   <div>
     <ul class="news-list">
+      <li class="news-item"><time datetime="2026-12">Dec 2026</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-consensus-masks-risk">ICLR 2027</a></strong>.</p></li>
       <li class="news-item"><time datetime="2026-12">Dec 2026</time><p>One paper accepted to <strong><a href="{{ '/publications/' | relative_url }}#paper-scarce-expert-attention">AAAI 2027</a></strong>.</p></li>
       <li class="news-item"><time datetime="2026-09">Sep 2026</time><p>One paper accepted by <strong><a href="{{ '/publications/' | relative_url }}#paper-knot">Genome Biology</a></strong>.</p></li>
       <li class="news-item"><time datetime="2026-06">Jun 2026</time><p>One paper accepted for oral presentation at the <strong>ICML 2026 FAGEN Workshop</strong>.</p></li>
